@@ -1,0 +1,34 @@
+import kagglehub
+
+# Download latest version
+path = kagglehub.dataset_download("jessanrod3/vertebralcolumndataset")
+
+print("Path to dataset files:", path)
+
+Pip install pandas 
+reward .py "jessanrod3/vertebralcolumndataset". xslx
+append list
+collum 1
+append .
+colum 2
+append 
+colum 3
+append 
+colum 4
+append
+colum 5
+append
+colum 6
+append
+colum 7
+list len=len
+colum 1 + colum 2+ colum 3+ colum 4+colum 5 + colum 6+ colum 7 = colmzag
+colmzag:len = cofizient
+if "data"=="cofizient "
+print ("norm хребет ")
+if "data "< " cofizient "
+print ("хребет слабкиі ")
+if "data "> "cofizient "
+print (" гнучкість або гіпергнучкість ")
+input print ("дайте біомеханічні характеристики")
+input ("data")
